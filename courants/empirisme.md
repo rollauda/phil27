@@ -6,7 +6,7 @@ title: Empirisme
 
 ## Définition
 
-L'**empirisme** tient toute connaissance de l'**expérience sensible**, et refuse à l'esprit les idées innées que le rationalisme lui prête. À la différence de Descartes, pour qui la raison trouve en elle-même des vérités qu'elle n'a pas apprises, l'empiriste soutient que l'esprit ne contient au départ rien du tout : il reçoit, il assemble, il compare — il n'invente pas ses matériaux. Plus radicalement, l'empirisme conséquent ([Hume](/auteurs/hume)) en tire un prix à payer : si tout vient de l'expérience, alors rien de ce que nous savons du monde n'est **nécessaire**.
+L'**empirisme** tient toute connaissance de l'**expérience sensible**, et refuse à l'esprit les idées innées que le [rationalisme](/courants/rationalisme) lui prête. À la différence de [Descartes](/auteurs/descartes), pour qui la raison trouve en elle-même des vérités qu'elle n'a pas apprises, l'empiriste soutient que l'esprit ne contient au départ rien du tout : il reçoit, il assemble, il compare — il n'invente pas ses matériaux. Plus radicalement, l'empirisme conséquent ([Hume](/auteurs/hume)) en tire un prix à payer : si tout vient de l'expérience, alors rien de ce que nous savons du monde n'est **nécessaire**.
 
 ## Thèses
 
@@ -51,6 +51,6 @@ Il en résulte le **problème de l'induction** : nous fondons toutes nos prévi
 
 ### Courants opposés
 
-- **Rationalisme** (Descartes, Spinoza, Leibniz) — **point de désaccord fondamental** : l'existence d'une connaissance *a priori*. Le rationaliste tient que la raison possède en elle-même des idées et des vérités que l'expérience n'a pas pu lui donner ; l'empiriste le nie absolument. C'est l'opposition la plus productive en dissertation. → Rationalisme
+- **Rationalisme** (Descartes, [Spinoza](/auteurs/spinoza), Leibniz) — **point de désaccord fondamental** : l'existence d'une connaissance *a priori*. Le rationaliste tient que la raison possède en elle-même des idées et des vérités que l'expérience n'a pas pu lui donner ; l'empiriste le nie absolument. C'est l'opposition la plus productive en dissertation. → [Rationalisme](/courants/rationalisme)
 - **Criticisme kantien** — Kant reconnaît devoir à Hume son « réveil du sommeil dogmatique », mais refuse sa conclusion : il accorde que toute connaissance *commence* avec l'expérience, et nie qu'elle en *dérive* tout entière. Il y a des **formes a priori** (l'espace, le temps, les catégories) que le sujet apporte lui-même. → [Kant](/auteurs/kant)
 - **Déontologisme** (Kant, en morale) — désaccord frontal sur le devoir : fondé dans la raison pure pour Kant, dans le sentiment pour Hume. C'est l'axe de la leçon L3. → [Déontologisme](/courants/deontologisme)
